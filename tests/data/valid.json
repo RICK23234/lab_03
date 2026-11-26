@@ -1,0 +1,7 @@
+{
+    "format_version": 1,
+    "items": [
+        {"id": "book-1", "name": "Дюна", "year": 1965, "category": "книга", "creator": "Фрэнк Герберт", "genre": "фантастика", "duration": null},
+        {"id": "film-1", "name": "Дюна", "year": 2021, "category": "фильм", "creator": "Дени Вильнёв", "genre": "фантастика", "duration": 155}
+    ]
+}
