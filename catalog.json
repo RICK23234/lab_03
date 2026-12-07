@@ -1,23 +1,32 @@
 {
     "format_version": 1,
-    "items": [
-        {
-            "id": "film01",
-            "name": "Дюна",
-            "year": 1000,
-            "category": "фильмец",
-            "creator": "ктото",
-            "genre": "фантастикалюты",
-            "duration": 2001
-        },
-        {
-            "id": "film02",
-            "name": "Дюна",
-            "year": 1000,
-            "category": "фильмец",
-            "creator": "ктото",
-            "genre": "фантастикалюты",
-            "duration": 2001
-        }
-    ]
+    "schema": {
+        "MediaItem": [
+            "category",
+            "creator",
+            "genre",
+            "id",
+            "name",
+            "year"
+        ],
+        "ReadableItem": [
+            "category",
+            "creator",
+            "genre",
+            "id",
+            "name",
+            "pages",
+            "year"
+        ],
+        "TimeBasedItem": [
+            "category",
+            "creator",
+            "duration",
+            "genre",
+            "id",
+            "name",
+            "year"
+        ]
+    },
+    "items": []
 }

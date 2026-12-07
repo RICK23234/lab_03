@@ -1,7 +1,13 @@
 {
     "format_version": 1,
+    "schema": {
+        "MediaItem": ["category", "creator", "genre", "id", "name", "year"],
+        "ReadableItem": ["category", "creator", "genre", "id", "name", "pages", "year"],
+        "TimeBasedItem": ["category", "creator", "duration", "genre", "id", "name", "year"]
+    },
     "items": [
-        {"id": "book-1", "name": "Дюна", "year": 1965, "category": "книга", "creator": "Фрэнк Герберт", "genre": "фантастика", "duration": null},
-        {"id": "film-1", "name": "Дюна", "year": 2021, "category": "фильм", "creator": "Дени Вильнёв", "genre": "фантастика", "duration": 155}
+        {"id": "book-1", "name": "Дюна", "year": "1965", "category": "книга", "creator": "Фрэнк Герберт", "genre": "фантастика", "pages": "240"},
+        {"id": "film-1", "name": "Дюна", "year": "2021", "category": "фильм", "creator": "Дени Вильнёв", "genre": "фантастика", "duration": "2:35:00"},
+        {"id": "photo-1", "name": "Пустыня", "year": "2020", "category": "фотография", "creator": "Анна", "genre": "пейзаж"}
     ]
 }
